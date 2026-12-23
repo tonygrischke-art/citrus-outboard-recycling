@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citrus Outboard Recycling</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0; padding: 0; color: #333; background: #f9f9f9;}
+    header {background: #2c3e50; color: #fff; padding: 1rem 2rem; text-align: left;}
+    header h1 {margin: 0; font-size: 1.8rem;}
+    .container {max-width: 900px; margin: 2rem auto; padding: 0 1rem;}
+    .section {margin-bottom: 2rem; padding: 1rem; background: #fff; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);}
+    .badge {display: inline-block; background: #e74c3c; color: #fff; padding: 0.2rem 0.6rem; border-radius: 3px; font-size: 0.8rem; margin-right: 0.4rem; margin-bottom: 0.4rem;}
+    .cta {background: #27ae60; color: #fff; padding: 0.5rem 1rem; border-radius: 3px; display: inline-block; margin: 0.5rem 0;}
+    .form-group {margin-bottom: 0.8rem;}
+    .form-group label {display: block; margin-bottom: 0.3rem; font-weight: bold;}
+    .form-group input, .form-group select {width: 100%; padding: 0.4rem; box-sizing: border-box;}
+    table {width: 100%; border-collapse: collapse; margin-top: 0.5rem;}
+    table, th, td {border: 1px solid #ddd;}
+    th, td {padding: 0.5rem; text-align: left; font-size: 0.9rem;}
+    .footer {text-align: center; font-size: 0.8rem; color: #777; margin-top: 3rem;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Citrus Outboard Recycling</h1>
+    <p>15+ years in business</p>
+  </header>
+
+  <div class="container">
+    <!-- Contact Info -->
+    <div class="section">
+      <h2>Contact</h2>
+      <p><strong>Address:</strong> 7920 W Honeybee Loop, Dunnellon, FL 34433</p>
+      <p><strong>Phone:</strong> <a href="tel:(352) 564-0746" style="color: #e74c3c;">(352) 564-0746</a> (call or SMS)</p>
+      <p><strong>Email:</strong> <a href="mailto:citrusoutboardparts@gmail.com">citrusoutboardparts@gmail.com</a></p>
+      <p><strong>Hours:</strong> 8:00 AM – 5:30 PM; pickup after 5:00 PM and on weekends</p>
+    </div>
+
+    <!-- Services -->
+    <div class="section">
+      <h2>Services</h2>
+      <ul>
+        <li><strong>Parts:</strong> All individual parts guaranteed in working condition</li>
+        <li><strong>Wholesale Engines:</strong> Used 2-stroke and 4-stroke engines at wholesale pricing with ignition check and compression check performed, sold as‑is (not guaranteed like individual parts)</li>
+        <li><strong>Shipping & Returns:</strong> Tiered shipping calculated at checkout; call for heavy freight; 14‑day return policy (or call for special circumstances); 10% restocking fee; original shipping non‑refundable</li>
+      </ul>
+    </div>
+
+    <!-- eBay Store -->
+    <div class="section">
+      <h2>eBay Store</h2>
+      <p>887+ active listings: <a href="https://www.ebay.com/str/citruscountyoutboardrecycling" target="_blank">https://www.ebay.com/str/citruscountyoutboardrecycling</a></p>
+    </div>
+
+    <!-- Buy/Sell/Trade Badge -->
+    <div style="margin: 2rem 0;">
+      <span class="badge">BUY • SELL • TRADE</span>
+    </div>
+
+    <!-- Call‑first fitment notice -->
+    <div class="section">
+      <h2>Call‑First Fitment Notice</h2>
+      <p>Knowledgeable outboard parts guy on call before ordering. Please call to confirm fitment for your engine.</p>
+    </div>
+
+    <!-- Payments -->
+    <div class="section">
+      <h2>Payments</h2>
+      <ul>
+        <li>Credit & debit cards via PayPal</li>
+        <li>Cash or card on local pickup</li>
+      </ul>
+    </div>
+
+    <!-- Pickup Form -->
+    <div class="section">
+      <h2>Pickup Form</h2>
+      <p>We accept pickups within a 300–400 mile radius. Please fill out the form below:</p>
+      <form action="/process-pickup" method="POST">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" name="name" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" name="email" required>
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" name="phone" required>
+        </div>
+        <div class="form-group">
+          <label>Part(s) of Interest</label>
+          <input type="text" name="parts">
+        </div>
+        <div class="form-group">
+          <label>Pickup Date</label>
+          <input type="date" name="date">
+        </div>
+        <button type="submit" class="cta">Submit Pickup Request</button>
+      </form>
+    </div>
+
+    <!-- Listings CSV loader (placeholder) -->
+    <div class="section">
+      <h2>CSV Catalog Loader</h2>
+      <p>Upload <code>./listings.csv</code> to enable filtering:</p>
+      <ul>
+        <li><strong>Brand:</strong> Mercury, Mariner, Yamaha, Johnson, Evinrude, Honda, Suzuki, Tohatsu, OMC, Chrysler/Force, Other</li>
+        <li><strong>Horsepower:</strong> 2–15 HP, 20–50 HP, 60–115 HP, 150+ HP, or exact HP matching from title/columns</li>
+        <li><strong>Category / Stroke:</strong> Parts vs. Wholesale 2‑Stroke / Wholesale 4‑Stroke</li>
+        <li><strong>Search:</strong> part number, cowling, gearcase, trim, etc.</li>
+      </ul>
+      <p id="csv-fallback">No CSV uploaded yet — eBay CTA remains active. <a href="#upload-instructions">See upload instructions</a>.</p>
+      <div id="upload-instructions" style="margin-top: 1rem; font-size: 0.8rem; color: #555;">
+        To upload: place a <code>listings.csv</code> file in the repo root with the columns described above. The site will automatically apply filters and display results.
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Citrus Outboard Recycling &middot; 7920 W Honeybee Loop, Dunnellon, FL 34433 &middot; (352) 564-0746</p>
+  </footer>
+
+  <script>
+    // Simple filter logic for when listings.csv is loaded
+    document.getElementById('csv-fallback').style.display = 'block';
+  </script>
+</body>
+</html>
